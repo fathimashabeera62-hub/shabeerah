@@ -1,0 +1,32 @@
+nav{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background:black ;
+  color: white;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+.hero{
+  height: 500px;
+  width: 100%;
+  background-image: url("https://img.magnific.com/premium-vector/glitter-pink-leafy-frame_53876-116089.jpg?semt=ais_hybrid&w=740&q=80");
+  background: lightblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.hero h1{
+  font-size: 45px;
+}
+button {
+  padding: 12px 25px;
+  background: black;
+  color: white;
+  border: none;
+}
